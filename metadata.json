@@ -1,0 +1,8 @@
+{
+  "name": "ProPortfolio - Senior Web Developer",
+  "description": "A professional portfolio website featuring modern aesthetics, skill visualizations, project showcases, and an interactive AI assistant powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
